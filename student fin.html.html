@@ -1,0 +1,40 @@
+<!-- templates/index.html -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Student Finance Manager</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body{font-family: Arial, sans-serif; margin:20px}
+.card{border-radius:8px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,0.08);margin-bottom:12px}
+.row{display:flex;gap:12px}
+.col{flex:1}
+#alerts{color:#b00}
+</style>
+</head>
+<body>
+<h2>Student Finance Manager — Dashboard</h2>
+<div class="row">
+<div class="col card">
+<h3>Upload transactions (CSV)</h3>
+<input id="file" type="file" accept=".csv" />
+<button id="uploadBtn">Upload</button>
+<p id="uploadStatus"></p>
+</div>
+<div class="col card">
+<h3>Create goal</h3>
+<input id="goalName" placeholder="Goal name" />
+<input id="goalTarget" type="number" placeholder="Target amount" />
+<button id="addGoal">Add goal</button>
+<div id="goalsList"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="col card">
+<h3>Spending by Category</h3>
+<canvas id="catChart"></canvas>
+</div> 
+
